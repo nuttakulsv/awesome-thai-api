@@ -7,15 +7,15 @@ Thai APIs that actually work: government services and the platforms Thai develop
 Most lists of Thai APIs you'll find are half dead links. This one **calls every API daily** and updates the "Working" column itself. For APIs that need no key it also checks that the response still looks the same, and each of them comes with a `curl` you can paste right away.
 
 <!-- apis:start -->
-_Last checked 2026-12-07 (UTC) from GitHub's servers outside Thailand_
+_Last checked 2026-12-08 (UTC) from GitHub's servers outside Thailand_
 
 ### Weather and disasters
 
 | API | What it gives you | Key | Working |
 |---|---|---|---|
 | [TMD Earthquake feed](https://earthquake.tmd.go.th/)<br><sub>Thai Meteorological Department</sub> | Recent earthquakes in Thailand and the region, as RSS | no key | ✅ |
-| [TMD Weather API](https://data.tmd.go.th/api/index1.php)<br><sub>Thai Meteorological Department</sub> | Daily weather, 7-day forecasts, warnings, rainfall, earthquakes (XML). The docs include a sample uid/ukey to try; register your own for real use | free sign-up | ⚠️ TimeoutError |
-| [TMD NWP Forecast API](https://data.tmd.go.th/nwpapi/doc/)<br><sub>Thai Meteorological Department</sub> | Numerical hourly and daily forecasts by coordinates or province (JSON) | free sign-up | ⚠️ TimeoutError |
+| [TMD Weather API](https://data.tmd.go.th/api/index1.php)<br><sub>Thai Meteorological Department</sub> | Daily weather, 7-day forecasts, warnings, rainfall, earthquakes (XML). The docs include a sample uid/ukey to try; register your own for real use | free sign-up | ✅ |
+| [TMD NWP Forecast API](https://data.tmd.go.th/nwpapi/doc/)<br><sub>Thai Meteorological Department</sub> | Numerical hourly and daily forecasts by coordinates or province (JSON) | free sign-up | ✅ |
 
 <details><summary>Example requests</summary>
 
@@ -162,7 +162,7 @@ curl -sG https://data.bangkok.go.th/api/3/action/package_search --data-urlencode
 
 | API | What it gives you | Key | Working |
 |---|---|---|---|
-| [Longdo Map API](https://map.longdo.com/api)<br><sub>Metamedia Technology</sub> | Maps of Thailand, place search, geocoding and routing, with a free tier | free sign-up | ⚠️ TimeoutError |
+| [Longdo Map API](https://map.longdo.com/api)<br><sub>Metamedia Technology</sub> | Maps of Thailand, place search, geocoding and routing, with a free tier | free sign-up | ✅ |
 | [Thailand Post Track & Trace API](https://track.thailandpost.co.th/developerGuide)<br><sub>Thailand Post</sub> | Track parcels by tracking number. Free token on sign-up | free sign-up | ✅ |
 
 ### Thai language and AI

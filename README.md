@@ -7,15 +7,15 @@
 ลิสต์ API ไทยส่วนใหญ่ที่เจอในเน็ตมักลิงก์เสียไปครึ่งหนึ่งแล้ว ลิสต์นี้ต่างตรงที่**มีสคริปต์เรียกทุก API ให้ทุกวัน** แล้วอัปเดตคอลัมน์ "ใช้ได้ไหม" ให้เอง ตัวที่ไม่ต้องใช้ key จะตรวจถึงขั้นว่าข้อมูลที่ตอบกลับมายังหน้าตาเหมือนเดิม และทุกตัวที่ไม่ต้องใช้ key มีตัวอย่าง `curl` ให้ลองได้ทันที
 
 <!-- apis:start -->
-_ตรวจล่าสุด 2026-12-07 (UTC) จากเซิร์ฟเวอร์ของ GitHub ในต่างประเทศ_
+_ตรวจล่าสุด 2026-12-08 (UTC) จากเซิร์ฟเวอร์ของ GitHub ในต่างประเทศ_
 
 ### สภาพอากาศและภัยพิบัติ
 
 | API | ใช้ทำอะไร | ต้องใช้ key ไหม | ใช้ได้ไหม |
 |---|---|---|---|
 | [TMD Earthquake feed](https://earthquake.tmd.go.th/)<br><sub>กรมอุตุนิยมวิทยา</sub> | รายการแผ่นดินไหวล่าสุดในไทยและภูมิภาค เป็น RSS | ไม่ต้องใช้ key | ✅ |
-| [TMD Weather API](https://data.tmd.go.th/api/index1.php)<br><sub>กรมอุตุนิยมวิทยา</sub> | อากาศรายวัน พยากรณ์ 7 วัน ประกาศเตือนภัย ปริมาณฝน แผ่นดินไหว (XML) เอกสารมี uid/ukey ตัวอย่างให้ลอง ใช้จริงควรสมัคร key เอง | สมัครฟรี | ⚠️ TimeoutError |
-| [TMD NWP Forecast API](https://data.tmd.go.th/nwpapi/doc/)<br><sub>กรมอุตุนิยมวิทยา</sub> | พยากรณ์อากาศเชิงตัวเลขรายชั่วโมงและรายวัน ระบุพิกัดหรือจังหวัดได้ (JSON) | สมัครฟรี | ⚠️ TimeoutError |
+| [TMD Weather API](https://data.tmd.go.th/api/index1.php)<br><sub>กรมอุตุนิยมวิทยา</sub> | อากาศรายวัน พยากรณ์ 7 วัน ประกาศเตือนภัย ปริมาณฝน แผ่นดินไหว (XML) เอกสารมี uid/ukey ตัวอย่างให้ลอง ใช้จริงควรสมัคร key เอง | สมัครฟรี | ✅ |
+| [TMD NWP Forecast API](https://data.tmd.go.th/nwpapi/doc/)<br><sub>กรมอุตุนิยมวิทยา</sub> | พยากรณ์อากาศเชิงตัวเลขรายชั่วโมงและรายวัน ระบุพิกัดหรือจังหวัดได้ (JSON) | สมัครฟรี | ✅ |
 
 <details><summary>ตัวอย่างการเรียก</summary>
 
@@ -162,7 +162,7 @@ curl -sG https://data.bangkok.go.th/api/3/action/package_search --data-urlencode
 
 | API | ใช้ทำอะไร | ต้องใช้ key ไหม | ใช้ได้ไหม |
 |---|---|---|---|
-| [Longdo Map API](https://map.longdo.com/api)<br><sub>Metamedia Technology</sub> | แผนที่ประเทศไทย ค้นหาสถานที่ แปลงที่อยู่เป็นพิกัด และเส้นทาง มี free tier | สมัครฟรี | ⚠️ TimeoutError |
+| [Longdo Map API](https://map.longdo.com/api)<br><sub>Metamedia Technology</sub> | แผนที่ประเทศไทย ค้นหาสถานที่ แปลงที่อยู่เป็นพิกัด และเส้นทาง มี free tier | สมัครฟรี | ✅ |
 | [Thailand Post Track & Trace API](https://track.thailandpost.co.th/developerGuide)<br><sub>ไปรษณีย์ไทย</sub> | ติดตามสถานะพัสดุด้วยเลขพัสดุ สมัครรับ token ฟรี | สมัครฟรี | ✅ |
 
 ### ภาษาไทยและ AI

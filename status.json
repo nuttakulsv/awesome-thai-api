@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "results": {
   "air4thai": {
    "ok": true,
@@ -15,12 +15,12 @@
    "detail": "HTTP 200"
   },
   "tmd-api": {
-   "ok": false,
-   "detail": "TimeoutError"
+   "ok": true,
+   "detail": "HTTP 200"
   },
   "tmd-nwp": {
-   "ok": false,
-   "detail": "TimeoutError"
+   "ok": true,
+   "detail": "HTTP 200"
   },
   "thaiwater": {
    "ok": true,
@@ -59,8 +59,8 @@
    "detail": "ConnectionResetError"
   },
   "longdo": {
-   "ok": false,
-   "detail": "TimeoutError"
+   "ok": true,
+   "detail": "HTTP 200"
   },
   "thailandpost": {
    "ok": true,
