@@ -7,7 +7,7 @@ Thai APIs that actually work: government services and the platforms Thai develop
 Most lists of Thai APIs you'll find are half dead links. This one **calls every API daily** and updates the "Working" column itself. For APIs that need no key it also checks that the response still looks the same, and each of them comes with a `curl` you can paste right away.
 
 <!-- apis:start -->
-_Last checked 2026-12-09 (UTC) from GitHub's servers outside Thailand_
+_Last checked 2026-12-10 (UTC) from GitHub's servers outside Thailand_
 
 ### Weather and disasters
 
@@ -105,7 +105,7 @@ curl -s https://oil-price.bangchak.co.th/ApiOilPrice2/th
 
 | API | What it gives you | Key | Working |
 |---|---|---|---|
-| [BOT API](https://portal.api.bot.or.th/)<br><sub>Bank of Thailand</sub> | Exchange rates, interest rates, financial institution holidays and economic statistics. Free sign-up on the API portal | free sign-up | ✅ |
+| [BOT API](https://portal.api.bot.or.th/)<br><sub>Bank of Thailand</sub> | Exchange rates, interest rates, financial institution holidays and economic statistics. Free sign-up on the API portal | free sign-up | ⚠️ HTTP 403 |
 | [Bitkub Public API](https://github.com/bitkub/bitkub-official-api-docs)<br><sub>Bitkub</sub> | Crypto prices in baht (ticker, order book, trades). The public endpoints need no key | no key | ✅ |
 
 <details><summary>Example requests</summary>

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "results": {
   "air4thai": {
    "ok": true,
@@ -35,8 +35,8 @@
    "detail": "HTTP 200"
   },
   "bot": {
-   "ok": true,
-   "detail": "HTTP 200"
+   "ok": false,
+   "detail": "HTTP 403"
   },
   "bitkub": {
    "ok": true,
