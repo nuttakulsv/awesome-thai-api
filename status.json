@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "results": {
   "air4thai": {
    "ok": true,
@@ -19,8 +19,8 @@
    "detail": "HTTP 200"
   },
   "tmd-nwp": {
-   "ok": true,
-   "detail": "HTTP 200"
+   "ok": false,
+   "detail": "HTTP 503"
   },
   "thaiwater": {
    "ok": true,
