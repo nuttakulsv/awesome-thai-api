@@ -7,7 +7,7 @@ Thai APIs that actually work: government services and the platforms Thai develop
 Most lists of Thai APIs you'll find are half dead links. This one **calls every API daily** and updates the "Working" column itself. For APIs that need no key it also checks that the response still looks the same, and each of them comes with a `curl` you can paste right away.
 
 <!-- apis:start -->
-_Last checked 2026-12-18 (UTC) from GitHub's servers outside Thailand_
+_Last checked 2026-12-19 (UTC) from GitHub's servers outside Thailand_
 
 ### Weather and disasters
 
@@ -169,7 +169,7 @@ curl -sG https://data.bangkok.go.th/api/3/action/package_search --data-urlencode
 
 | API | What it gives you | Key | Working |
 |---|---|---|---|
-| [AI for Thai](https://www.aiforthai.in.th/)<br><sub>NECTEC</sub> | Thai word segmentation, translation, speech-to-text, Thai text-to-speech, OCR and more. Free key | free sign-up | ✅ |
+| [AI for Thai](https://www.aiforthai.in.th/)<br><sub>NECTEC</sub> | Thai word segmentation, translation, speech-to-text, Thai text-to-speech, OCR and more. Free key | free sign-up | ⚠️ ConnectionRefusedError |
 | [Typhoon](https://opentyphoon.ai/)<br><sub>SCB 10X</sub> | Large language models tuned for Thai, with an OpenAI-compatible API | free sign-up | ✅ |
 
 ### Messaging and payments
@@ -179,7 +179,7 @@ curl -sG https://data.bangkok.go.th/api/3/action/package_search --data-urlencode
 | [LINE Messaging API](https://developers.line.biz/en/docs/messaging-api/)<br><sub>LINE</sub> | Build LINE bots and message your LINE Official Account's users | free sign-up | ✅ |
 | [Opn Payments (Omise)](https://www.omise.co/docs)<br><sub>Opn</sub> | Accept cards, PromptPay, mobile banking and TrueMoney. Test keys available | paid | ✅ |
 | [SCB Open API](https://developer.scb/)<br><sub>SCB</sub> | QR payments, slip verification and other banking services, with a sandbox | free sign-up | ✅ |
-| [KBank API](https://apiportal.kasikornbank.com/)<br><sub>KBank</sub> | QR payments, slip verification and other banking services, with a sandbox | free sign-up | ✅ |
+| [KBank API](https://apiportal.kasikornbank.com/)<br><sub>KBank</sub> | QR payments, slip verification and other banking services, with a sandbox | free sign-up | ⚠️ TimeoutError |
 
 ¹ Works, but the server sends an incomplete certificate chain. Browsers and curl cope; Python, Java and many HTTP clients fail with `CERTIFICATE_VERIFY_FAILED`. Add the intermediate certificate to your CA bundle rather than turning verification off.
 

@@ -7,7 +7,7 @@
 ลิสต์ API ไทยส่วนใหญ่ที่เจอในเน็ตมักลิงก์เสียไปครึ่งหนึ่งแล้ว ลิสต์นี้ต่างตรงที่**มีสคริปต์เรียกทุก API ให้ทุกวัน** แล้วอัปเดตคอลัมน์ "ใช้ได้ไหม" ให้เอง ตัวที่ไม่ต้องใช้ key จะตรวจถึงขั้นว่าข้อมูลที่ตอบกลับมายังหน้าตาเหมือนเดิม และทุกตัวที่ไม่ต้องใช้ key มีตัวอย่าง `curl` ให้ลองได้ทันที
 
 <!-- apis:start -->
-_ตรวจล่าสุด 2026-12-18 (UTC) จากเซิร์ฟเวอร์ของ GitHub ในต่างประเทศ_
+_ตรวจล่าสุด 2026-12-19 (UTC) จากเซิร์ฟเวอร์ของ GitHub ในต่างประเทศ_
 
 ### สภาพอากาศและภัยพิบัติ
 
@@ -169,7 +169,7 @@ curl -sG https://data.bangkok.go.th/api/3/action/package_search --data-urlencode
 
 | API | ใช้ทำอะไร | ต้องใช้ key ไหม | ใช้ได้ไหม |
 |---|---|---|---|
-| [AI for Thai](https://www.aiforthai.in.th/)<br><sub>NECTEC</sub> | ตัดคำ แปลภาษา แปลงเสียงเป็นข้อความ อ่านออกเสียงภาษาไทย OCR และอื่นๆ สมัคร key ฟรี | สมัครฟรี | ✅ |
+| [AI for Thai](https://www.aiforthai.in.th/)<br><sub>NECTEC</sub> | ตัดคำ แปลภาษา แปลงเสียงเป็นข้อความ อ่านออกเสียงภาษาไทย OCR และอื่นๆ สมัคร key ฟรี | สมัครฟรี | ⚠️ ConnectionRefusedError |
 | [Typhoon](https://opentyphoon.ai/)<br><sub>SCB 10X</sub> | โมเดลภาษาขนาดใหญ่ที่เก่งภาษาไทย เรียกผ่าน API แบบเดียวกับ OpenAI | สมัครฟรี | ✅ |
 
 ### แชตและการชำระเงิน
@@ -179,7 +179,7 @@ curl -sG https://data.bangkok.go.th/api/3/action/package_search --data-urlencode
 | [LINE Messaging API](https://developers.line.biz/en/docs/messaging-api/)<br><sub>LINE</sub> | ทำ LINE bot และส่งข้อความหาผู้ใช้ LINE OA | สมัครฟรี | ✅ |
 | [Opn Payments (Omise)](https://www.omise.co/docs)<br><sub>Opn</sub> | รับชำระเงินด้วยบัตร PromptPay โมบายแบงกิ้ง และ TrueMoney มี test key ให้ลอง | มีค่าใช้จ่าย | ✅ |
 | [SCB Open API](https://developer.scb/)<br><sub>ธนาคารไทยพาณิชย์</sub> | QR payment, ตรวจสลิป และบริการธนาคารอื่นๆ มี sandbox ให้ทดสอบ | สมัครฟรี | ✅ |
-| [KBank API](https://apiportal.kasikornbank.com/)<br><sub>ธนาคารกสิกรไทย</sub> | QR payment, ตรวจสลิป และบริการธนาคารอื่นๆ มี sandbox ให้ทดสอบ | สมัครฟรี | ✅ |
+| [KBank API](https://apiportal.kasikornbank.com/)<br><sub>ธนาคารกสิกรไทย</sub> | QR payment, ตรวจสลิป และบริการธนาคารอื่นๆ มี sandbox ให้ทดสอบ | สมัครฟรี | ⚠️ TimeoutError |
 
 ¹ ใช้ได้ แต่เซิร์ฟเวอร์ส่งใบรับรอง SSL มาไม่ครบ เบราว์เซอร์กับ curl ไม่มีปัญหา แต่ Python, Java และ HTTP client หลายตัวจะเจอ `CERTIFICATE_VERIFY_FAILED` ให้เพิ่ม intermediate certificate ใน CA bundle เอง อย่าปิดการตรวจใบรับรอง
 
