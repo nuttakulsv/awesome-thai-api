@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "results": {
   "air4thai": {
    "ok": true,
@@ -67,8 +67,8 @@
    "detail": "HTTP 200"
   },
   "aiforthai": {
-   "ok": false,
-   "detail": "ConnectionRefusedError"
+   "ok": true,
+   "detail": "HTTP 200"
   },
   "typhoon": {
    "ok": true,
@@ -87,8 +87,8 @@
    "detail": "HTTP 200"
   },
   "kbank": {
-   "ok": false,
-   "detail": "TimeoutError"
+   "ok": true,
+   "detail": "HTTP 200"
   }
  }
 }
