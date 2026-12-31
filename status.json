@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "results": {
   "air4thai": {
    "ok": true,
@@ -88,7 +88,7 @@
   },
   "kbank": {
    "ok": false,
-   "detail": "TimeoutError"
+   "detail": "ConnectionRefusedError"
   }
  }
 }
